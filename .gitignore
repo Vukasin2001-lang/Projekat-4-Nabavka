@@ -1,0 +1,14 @@
+*.db
+*.db-*
+*.sqlite*
+nabavka_backup*
+*.bak
+*.zip
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+ai_model.py

@@ -1,0 +1,18 @@
+﻿ID;Test;Rezultat;Sekunde;Detalji
+1;Prijava, bez sesije odbijeno, najmanje 10 dobavljaca;PASS;0.309;
+2;Evidencija proizvoda i budzeta;PASS;0.021;
+3;Nepotpun zahtev i ogranicanja podnosioca;PASS;0.159;
+4;"AI zaustavlja nepotpun zahtev; odobrenje odbijeno";PASS;0.159;
+5;Zabrana ponuda, porucivanja i nedozvoljene uloge;PASS;0.14;
+6;Dopuna, verzija zahteva i odbijena zastarela izmena;PASS;0.147;
+7;Vlasnistvo zahteva i prava pristupa;PASS;0.321;
+8;"Ponude za sve stavke; potvrda je obavezna";PASS;0.169;
+9;Cetiri AI alata, rangiranje i ponovna analiza bez duplikata predloga;PASS;0.231;
+10;Ljudsko odobrenje tacne verzije predloga;PASS;0.144;
+11;Izmena odobrenog zahteva ponistava predlog i stare ponude;PASS;0.53;
+12;Izmena cene nakon odobrenja zahteva novo odobrenje;PASS;0.72;
+13;Porudzbenica jednom, budzet umanjen tacno jednom;PASS;0.146;
+14;Nedovoljan budzet i odbijanje zahteva;PASS;0.51;
+15;Simulirana greska modela i rucni rezervni tok;PASS;0.514;
+16;Metrike, istorija odobrenja i deaktiviran nalog;PASS;0.173;
+17;"Neispravan poziv AI alata odbijen i evidentiran; model se oporavlja";PASS;0.214;
